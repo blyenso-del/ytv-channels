@@ -777,10 +777,6 @@ webview://https://www.gdtv.cn/tvChannelDetail/15
 https://cdn3.indevs.in/stream/tvb/fct/
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/翡翠台.png" group-title="港澳台",翡翠台
 http://r.jdshipin.com/62WM7
-#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://live.fanmingming.cn/tv/翡翠台.png" group-title="港澳台",翡翠台
-https://cdn3.indevs.in/stream/live/jade/
-#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/翡翠台.png" group-title="港澳台",翡翠台
-http://iptv.4666888.xyz/iptv2A.php?id=34
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://live.fanmingming.cn/tv/明珠台.png" group-title="港澳台",明珠台
 https://cdn3.indevs.in/stream/tvb/mzt/
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/明珠台.png" group-title="港澳台",明珠台
@@ -791,6 +787,10 @@ http://r.jdshipin.com/jUx8K
 https://cdn3.indevs.in/stream/tvb/tvbp/
 #EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/TVB Plus.png" group-title="港澳台",TVB Plus
 http://r.jdshipin.com/ndGgS
+#EXTINF:-1 group-title="港澳台",TVB Plus
+https://cdn3.indevs.in/stream/live/jade/
+#EXTINF:-1 group-title="港澳台",TVB Plus
+http://iptv.4666888.xyz/iptv2A.php?id=34
 #EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻台" tvg-logo="https://live.fanmingming.cn/tv/无线新闻台.png" group-title="港澳台",无线新闻台
 https://cdn6.cc.cd/163189/wxxw
 #EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻台" tvg-logo="https://live.fanmingming.cn/tv/无线新闻台.png" group-title="港澳台",无线新闻台
@@ -1093,28 +1093,16 @@ http://8.138.7.223/tv/cwjd.php
 http://f.123.rr.kg/163189/cwjd
 #EXTINF:-1 tvg-id="战争电影" tvg-name="战争电影" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典影视",战争电影
 https://live.metshop.top/huya/15321830
-https://huyazhibo.de5.net/?id=15321830
-https://live.metshop.top/huya/15321830?cdn=txcdn
 #EXTINF:-1 tvg-id="诺兰电影" tvg-name="诺兰电影" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典影视",诺兰电影
 https://live.metshop.top/huya/30080257
-https://huyazhibo.de5.net/?id=30080257
-https://live.metshop.top/huya/30080257?cdn=txcdn
 #EXTINF:-1 tvg-id="国产电影" tvg-name="国产电影" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典影视",国产电影
 https://live.metshop.top/huya/11352897
-https://huyazhibo.de5.net/?id=11352897
-https://live.metshop.top/huya/11352897?cdn=txcdn
 #EXTINF:-1 tvg-id="冯导电影" tvg-name="冯导电影" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典影视",冯导电影
 https://live.metshop.top/huya/30631756
-https://huyazhibo.de5.net/?id=30631756
-https://live.metshop.top/huya/30631756?cdn=txcdn
 #EXTINF:-1 tvg-id="盗墓电影" tvg-name="盗墓电影" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典影视",盗墓电影
 https://live.metshop.top/huya/11601981
-https://huyazhibo.de5.net/?id=11601981
-https://live.metshop.top/huya/11601981?cdn=txcdn
 #EXTINF:-1 tvg-id="李小龙" tvg-name="李小龙" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典影视",李小龙
 https://live.metshop.top/huya/23865179
-https://huyazhibo.de5.net/?id=23865179
-https://live.metshop.top/huya/23865179?cdn=txcdn
 #EXTINF:-1 tvg-id="仙剑奇侠传" tvg-name="仙剑奇侠传" tvg-logo="https://live.fanmingming.cn/tv/仙剑奇侠传.png" group-title="经典剧场",仙剑奇侠传
 https://live.ottiptv.cc/yy/1382749903
 #EXTINF:-1 tvg-id="金庸武侠" tvg-name="金庸武侠" tvg-logo="https://live.fanmingming.cn/tv/金庸武侠.png" group-title="经典剧场",金庸武侠
@@ -1143,8 +1131,6 @@ http://jsmov2.a.yximgs.com/bs3/video-hls/5232901391302199073_hlsb.m3u8
 http://jsmov2.a.yximgs.com/bs3/video-hls/5216294367991385255_hlsb.m3u8
 #EXTINF:-1 tvg-id="Netflix开年重磅悬疑剧" tvg-name="Netflix开年重磅悬疑剧" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典剧场",Netflix开年重磅悬疑剧
 https://live.metshop.top/huya/26355850
-https://huyazhibo.de5.net/?id=26355850
-https://live.metshop.top/huya/26355850?cdn=txcdn
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png" group-title="体育频道",CCTV-5
 http://120.198.95.220:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://live.fanmingming.cn/tv/CCTV5.png" group-title="体育频道",CCTV-5
