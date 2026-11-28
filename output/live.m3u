@@ -814,11 +814,11 @@ https://cdn3.indevs.in/stream/live/jade/
 #EXTINF:-1 group-title="港澳台",TVB Plus
 http://iptv.4666888.xyz/iptv2A.php?id=34
 #EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻台" tvg-logo="https://live.fanmingming.cn/tv/无线新闻台.png" group-title="港澳台",无线新闻台
+http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:7E:2F:ED&stream=153399
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻台" tvg-logo="https://live.fanmingming.cn/tv/无线新闻台.png" group-title="港澳台",无线新闻台
 http://beishan008.asuscomm.com:8890/bysid/83.m3u8
 #EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻台" tvg-logo="https://live.fanmingming.cn/tv/无线新闻台.png" group-title="港澳台",无线新闻台
 http://cdn6.123.rr.kg/163189/wxxw
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻台" tvg-logo="https://live.fanmingming.cn/tv/无线新闻台.png" group-title="港澳台",无线新闻台
-http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:7E:2F:ED&stream=153399
 #EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻台" tvg-logo="https://live.fanmingming.cn/tv/无线新闻台.png" group-title="港澳台",无线新闻台
 https://cdn6.cc.cd/163189/wxxw
 #EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻台" tvg-logo="https://live.fanmingming.cn/tv/无线新闻台.png" group-title="港澳台",无线新闻台
@@ -876,13 +876,13 @@ http://8.138.7.223/tv/fh.php?id=3
 #EXTINF:-1 tvg-id="ViuTV" tvg-name="ViuTV" tvg-logo="https://live.fanmingming.cn/tv/ViuTV.png" group-title="港澳台",ViuTV
 https://live.catvod.com/live.php?id=viu1_twn
 #EXTINF:-1 tvg-id="Now新闻台" tvg-name="Now新闻台" tvg-logo="https://live.fanmingming.cn/tv/Now新闻台.png" group-title="港澳台",Now新闻台
-http://45.192.97.170:8880/play/686.m3u8
-#EXTINF:-1 tvg-id="Now新闻台" tvg-name="Now新闻台" tvg-logo="https://live.fanmingming.cn/tv/Now新闻台.png" group-title="港澳台",Now新闻台
 http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
 #EXTINF:-1 tvg-id="Now新闻台" tvg-name="Now新闻台" tvg-logo="https://live.fanmingming.cn/tv/Now新闻台.png" group-title="港澳台",Now新闻台
 http://cdn.123.rr.kg/163189/now
 #EXTINF:-1 tvg-id="Now新闻台" tvg-name="Now新闻台" tvg-logo="https://live.fanmingming.cn/tv/Now新闻台.png" group-title="港澳台",Now新闻台
 https://fast.hidns.vip/163189/now
+#EXTINF:-1 tvg-id="Now新闻台" tvg-name="Now新闻台" tvg-logo="https://live.fanmingming.cn/tv/Now新闻台.png" group-title="港澳台",Now新闻台
+http://45.192.97.170:8880/play/686.m3u8
 #EXTINF:-1 tvg-id="Now新闻台" tvg-name="Now新闻台" tvg-logo="https://live.fanmingming.cn/tv/Now新闻台.png" group-title="港澳台",Now新闻台
 webview://https://news.now.com/home/live
 #EXTINF:-1 tvg-id="HOY TV" tvg-name="HOY TV" tvg-logo="https://live.fanmingming.cn/tv/HOYTV.png" group-title="港澳台",HOY TV
@@ -1135,6 +1135,28 @@ https://live.metshop.top/huya/30631756
 https://live.metshop.top/huya/11601981
 #EXTINF:-1 tvg-id="李小龙" tvg-name="李小龙" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典影视",李小龙
 https://live.metshop.top/huya/23865179
+#EXTINF:-1 tvg-id="经典9.8高分电影" tvg-name="经典9.8高分电影" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典影视",经典9.8高分电影
+https://live.metshop.top/huya/30509122?cdn=txcdn
+#EXTINF:-1 tvg-id="经典9.8高分电影" tvg-name="经典9.8高分电影" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典影视",经典9.8高分电影
+https://live.metshop.top/huya/30509122
+#EXTINF:-1 tvg-id="经典9.8高分电影" tvg-name="经典9.8高分电影" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典影视",经典9.8高分电影
+https://huyazhibo.de5.net/?id=30509122
+#EXTINF:-1 tvg-id="高分电影" tvg-name="高分电影" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典影视",高分电影
+https://live.metshop.top/huya/31402203
+#EXTINF:-1 tvg-id="高分电影" tvg-name="高分电影" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典影视",高分电影
+https://huyazhibo.de5.net/?id=31402203
+#EXTINF:-1 tvg-id="搞笑粤剧" tvg-name="搞笑粤剧" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典影视",搞笑粤剧
+https://live.metshop.top/huya/11352894?cdn=txcdn
+#EXTINF:-1 tvg-id="搞笑粤剧" tvg-name="搞笑粤剧" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典影视",搞笑粤剧
+https://live.metshop.top/huya/11352894
+#EXTINF:-1 tvg-id="搞笑粤剧" tvg-name="搞笑粤剧" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典影视",搞笑粤剧
+https://huyazhibo.de5.net/?id=11352894
+#EXTINF:-1 tvg-id="宫崎骏" tvg-name="宫崎骏" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典影视",宫崎骏
+https://huyazhibo.de5.net/?id=21059614
+#EXTINF:-1 tvg-id="宫崎骏" tvg-name="宫崎骏" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典影视",宫崎骏
+https://live.metshop.top/huya/21059614
+#EXTINF:-1 tvg-id="宫崎骏" tvg-name="宫崎骏" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典影视",宫崎骏
+https://live.metshop.top/huya/21059614?cdn=txcdn
 #EXTINF:-1 tvg-id="仙剑奇侠传" tvg-name="仙剑奇侠传" tvg-logo="https://live.fanmingming.cn/tv/仙剑奇侠传.png" group-title="经典剧场",仙剑奇侠传
 https://live.ottiptv.cc/yy/1382749903
 #EXTINF:-1 tvg-id="金庸武侠" tvg-name="金庸武侠" tvg-logo="https://live.fanmingming.cn/tv/金庸武侠.png" group-title="经典剧场",金庸武侠
@@ -1163,6 +1185,28 @@ http://jsmov2.a.yximgs.com/bs3/video-hls/5232901391302199073_hlsb.m3u8
 http://jsmov2.a.yximgs.com/bs3/video-hls/5216294367991385255_hlsb.m3u8
 #EXTINF:-1 tvg-id="Netflix开年重磅悬疑剧" tvg-name="Netflix开年重磅悬疑剧" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典剧场",Netflix开年重磅悬疑剧
 https://live.metshop.top/huya/26355850
+#EXTINF:-1 tvg-id="家有儿女" tvg-name="家有儿女" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典剧场",家有儿女
+https://live.metshop.top/huya/30523326
+#EXTINF:-1 tvg-id="家有儿女" tvg-name="家有儿女" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典剧场",家有儿女
+https://huyazhibo.de5.net/?id=30523326
+#EXTINF:-1 tvg-id="绝命毒师" tvg-name="绝命毒师" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典剧场",绝命毒师
+https://live.metshop.top/huya/13303478
+#EXTINF:-1 tvg-id="绝命毒师" tvg-name="绝命毒师" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典剧场",绝命毒师
+https://huyazhibo.de5.net/?id=13303478
+#EXTINF:-1 tvg-id="绝命毒师" tvg-name="绝命毒师" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典剧场",绝命毒师
+https://live.metshop.top/huya/13303478?cdn=txcdn
+#EXTINF:-1 tvg-id="李云飞" tvg-name="李云飞" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典剧场",李云飞
+https://live.metshop.top/huya/28078466?cdn=txcdn
+#EXTINF:-1 tvg-id="李云飞" tvg-name="李云飞" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典剧场",李云飞
+https://live.metshop.top/huya/28078466
+#EXTINF:-1 tvg-id="李云飞" tvg-name="李云飞" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典剧场",李云飞
+https://huyazhibo.de5.net/?id=28078466
+#EXTINF:-1 tvg-id="七龙珠" tvg-name="七龙珠" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典剧场",七龙珠
+https://live.metshop.top/huya/25650806
+#EXTINF:-1 tvg-id="七龙珠" tvg-name="七龙珠" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典剧场",七龙珠
+https://live.metshop.top/huya/25650806?cdn=txcdn
+#EXTINF:-1 tvg-id="七龙珠" tvg-name="七龙珠" tvg-logo="https://live.fanmingming.cn/tv/虎牙直播.png" group-title="经典剧场",七龙珠
+https://huyazhibo.de5.net/?id=25650806
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png" group-title="体育频道",CCTV-5
 http://183.11.239.36:808/hls/93/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png" group-title="体育频道",CCTV-5
