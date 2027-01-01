@@ -33,9 +33,9 @@ description: >-
    ```powershell
    python .agents/skills/update/scripts/update_group.py --group "<分组名>"
    ```
-   - 港澳台或需要防静止画面检测时，追加 `--check-motion` 与 `--code-search`（及按需 `--days 60`）：
+   - 港澳台或需要防静止画面检测时，追加 `--check-motion` 与 `--code-search`（默认 `--days 60`，可按需覆盖）：
      ```powershell
-     python .agents/skills/update/scripts/update_group.py --group "港澳台" --channels "翡翠台,无线新闻台" --days 60 --code-search --check-motion
+     python .agents/skills/update/scripts/update_group.py --group "港澳台" --channels "翡翠台,无线新闻台" --code-search --check-motion
      ```
 2. **向用户展示汇总结果**（旧源存活/失效数、新可用源 P1/P2/P3 分布，及若有疑似串台或静止画面剔除明细），确认后再写回。
 3. **用户确认后写入并校验**：
